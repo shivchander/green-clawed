@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#065f46;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#047857;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="pageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ffffff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f0fdf4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="200" cy="200" r="180" fill="url(#bgGrad)" />
+
+  <!-- Outer ring -->
+  <circle cx="200" cy="200" r="180" fill="none" stroke="#034e3b" stroke-width="4" />
+
+  <!-- Wiki pages (stacked, fanned) -->
+  <!-- Back page -->
+  <rect x="120" y="95" width="140" height="180" rx="6" ry="6" fill="#d1fae5" stroke="#065f46" stroke-width="2" transform="rotate(-8, 190, 185)" />
+
+  <!-- Middle page -->
+  <rect x="125" y="90" width="140" height="180" rx="6" ry="6" fill="#a7f3d0" stroke="#065f46" stroke-width="2" transform="rotate(-3, 195, 180)" />
+
+  <!-- Front page -->
+  <rect x="130" y="85" width="140" height="180" rx="6" ry="6" fill="url(#pageGrad)" stroke="#065f46" stroke-width="2.5" />
+
+  <!-- Lines on front page (document text) -->
+  <line x1="148" y1="115" x2="252" y2="115" stroke="#065f46" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="148" y1="135" x2="240" y2="135" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" />
+  <line x1="148" y1="150" x2="248" y2="150" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" />
+  <line x1="148" y1="165" x2="225" y2="165" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" />
+
+  <!-- Checkmark on front page -->
+  <circle cx="195" cy="210" r="22" fill="#059669" />
+  <polyline points="183,210 191,219 209,200" fill="none" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Connection nodes (wiki links) -->
+  <circle cx="100" cy="160" r="10" fill="#34d399" stroke="#065f46" stroke-width="2" />
+  <circle cx="290" cy="140" r="10" fill="#34d399" stroke="#065f46" stroke-width="2" />
+  <circle cx="290" cy="240" r="10" fill="#34d399" stroke="#065f46" stroke-width="2" />
+  <circle cx="105" cy="260" r="8" fill="#6ee7b7" stroke="#065f46" stroke-width="1.5" />
+  <circle cx="300" cy="190" r="6" fill="#6ee7b7" stroke="#065f46" stroke-width="1.5" />
+
+  <!-- Connection lines (wiki links between pages) -->
+  <line x1="110" y1="160" x2="130" y2="150" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="270" y1="150" x2="280" y2="142" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="270" y1="220" x2="282" y2="235" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="113" y1="257" x2="130" y2="245" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3" />
+  <line x1="295" y1="188" x2="270" y2="185" stroke="#34d399" stroke-width="1.5" stroke-dasharray="4,3" />
+
+  <!-- Text -->
+  <text x="200" y="326" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="800" fill="#ecfdf5" letter-spacing="3">GREEN</text>
+  <text x="200" y="356" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="28" font-weight="600" fill="#a7f3d0" letter-spacing="5">CLAWED</text>
+</svg>
